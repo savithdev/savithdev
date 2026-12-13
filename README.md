@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Savithkumar Rajakumar
 
-<!--
-**savithdev/savithdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering undergraduate at the
+Open University of Sri Lanka.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Interested in Full-Stack and Backend Development
+- Building practical software applications
+- Exploring AI and emerging technologies
+- Learning software architecture, security and testing
+
+## Tech Stack
+
+- C# | ASP.NET Core | Java | Spring Boot
+- Angular | TypeScript | Flutter | Dart
+- SQL Server | Entity Framework Core
+- REST APIs | Swagger | Git | GitHub
+
+## Featured Projects
+
+### MEDORA - Smart Clinic Appointment System
+
+A team-developed healthcare appointment management
+system supporting patients, doctors and administrators.
+
+Built with Angular, ASP.NET Core and SQL Server.
+
+[View Repository](https://github.com/nimi786/medora)
+
+### SavConvert
+
+An online file conversion platform built with Spring Boot.
+
+[View Repository](https://github.com/savithdev/SavConvert)
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/savithkumar-rajakumar-803b41364/)
